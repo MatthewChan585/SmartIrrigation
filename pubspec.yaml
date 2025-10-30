@@ -1,0 +1,48 @@
+name: software_dev_2025
+description: A Flutter project with that helps farmers optimize plant yields".
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  
+  sdk: ">=3.0.0 <4.0.0" # Specifies the Dart SDK version range
+
+dependencies:
+  
+  image_picker: ^1.1.2
+  flutter_markdown: ^0.6.15 # Markdown text in Flutter widgets
+  http: ^1.1.0 # Make HTTP requests
+  flutter:
+    sdk: flutter # Core Flutter SDK
+  cupertino_icons: ^1.0.6 # iOS-style icons
+
+  google_generative_ai: ^0.2.0
+  flutter_dotenv: ^5.0.2 # Load environment variables from a .env file
+  google_maps_flutter: ^2.5.0 # Embed Google Maps in your Flutter app
+  intl: ^0.18.1  # Internationalization (dates, numbers)
+  shared_preferences: ^2.2.2  # Local persistent key-value storage
+  permission_handler: ^11.0.1 # Request and manage runtime permissions
+  google_fonts: ^6.1.0 # Uses Google Fonts
+  geocoding: ^2.1.0 # Convert addresses to coordinates
+  flutter_typeahead: ^4.8.0 # Autocomplete text
+  google_maps_webservice: ^0.0.20-nullsafety.5 # Web service access to Google Maps API
+  geolocator: ^9.0.2 # Access device location (GPS)
+  flutter_riverpod: ^2.6.1
+  universal_html: ^2.2.4
+  file_picker: ^10.2.0
+
+dependency_overrides:
+  http: ^0.13.5 # Override http version for compatibility
+dev_dependencies:
+  flutter:
+    sdk: flutter
+  image_picker: ^1.0.7
+  flutter_test:
+    sdk: flutter # Flutter's test framework
+  flutter_lints: ^3.0.0 # Recommended linter rules
+  flutter_bluetooth_serial: 0.4.0 # Bluetooth serial communication 
+  mockito: ^5.4.4  # Mocking library for unit tests
+  build_runner: ^2.4.9 # Code generation utility
+
+flutter:
+  uses-material-design: true

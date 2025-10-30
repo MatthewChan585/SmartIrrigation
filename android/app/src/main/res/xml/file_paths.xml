@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- For accessing external storage -->
+    <external-path name="external_files" path="."/>
+    
+    <!-- For camera photos -->
+    <external-files-path name="camera_photos" path="Pictures" />
+    
+    <!-- For app-specific files -->
+    <files-path name="app_files" path="."/>
+</paths>
