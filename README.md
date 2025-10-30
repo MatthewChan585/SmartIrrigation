@@ -1,4 +1,4 @@
-# flutter_application_1
+# SmartIrrigation
 
 A new Flutter project.
 
